@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="stylesheet" href="assets/css/toast.css">
+    <title>Sortear Número Aleatório</title>
+</head>
+
+<body>
+    <main>
+        <section class="formulario">
+            <div class="container">
+
+                <label for="quantidade">Quantidade de números</label>
+                <input type="number" id="quantidade" placeholder="Ex: 10">
+
+                <label for="min">Número mínimo</label>
+                <input type="number" id="min" placeholder="Ex: 1">
+
+                <label for="max">Número máximo</label>
+                <input type="number" id="max" placeholder="Ex: 100">
+
+                <button class="botao" onclick="sortear()">
+                    Sortear
+                </button>
+
+            </div>
+        </section>
+
+        <section class="respostas box">
+            <h3>Números sorteados:</h3>
+            <div class="resultado"></div>
+        </section>
+
+        <section class="aproximadamente box">
+            <h3>Porcentagem de cada número:</h3>
+            <div class="stats"></div>
+        </section>
+
+    </main>
+
+    <script src="assets/js/index.js"></script>
+</body>
+
+</html>
